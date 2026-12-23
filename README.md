@@ -575,7 +575,7 @@ While a module takes the whole screen, Back on an Android phone closes it and le
 | Prop | What it sets |
 | --- | --- |
 | `system` | The instructions the visitor's model gets before the first question. |
-| `mcp` or `tools` | Where your tools come from: your MCP server's address, or any object with `listTools` and `callTool`. |
+| `mcp` or `tools` | Where your tools come from: your MCP server's address, or any object with `listTools` and `callTool`. A relative address is resolved against the page's address, so `/api/mcp` reaches the same server from every page, while `api/mcp` on `/blog/post` reaches `/blog/api/mcp`. |
 | `title`, `intro`, `placeholder` | Your words for the header, the empty conversation and the question box. |
 | `suggestions` | Questions shown in an empty conversation, sent with one click. |
 | `toolLabels` | A plain name per tool, shown while it runs. |
